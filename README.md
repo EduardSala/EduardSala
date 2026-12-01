@@ -1,6 +1,3 @@
-<div align="center">
-  <img src="https://upload.wikimedia.org/wikipedia/commons/9/95/Wrightflyer.jpg" width="100%" alt="Wright Flyer">
-</div>
 
 # Hi there, I'm Eduard! 👋 🇮🇹
 
